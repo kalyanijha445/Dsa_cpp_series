@@ -72,6 +72,8 @@ Arrraysss prblms
 - linear srch
 - Array is sorted order like 1,2,3,4,5 --> true
 - reverse an array
+- cnt occurance of target
+ arr = [7, 3, 5, 4, 3, 7], target = 7
 */
 
 #include<bits/stdc++.h>
@@ -118,9 +120,17 @@ void rvrsArr(int arr[], int n){
         st++, end--;
     }
 }
+void cntOccArr(int arr[], int n, int tar){
+    int cnt = 0;
+    for(int i=0; i<n; i++){
+        if(arr[i] == tar) cnt++;
+    }
+    cout << cnt;
+}
 
 int main(){
-    int arr[] = {10,200,30,40,89,90};
+    int arr[] = {10, 3, 5, 6, 6, 8,9 ,6,6};
+    cntOccArr(arr, 9, 6);
     for(int val : arr){
         cout<<val <<" ";
     }
@@ -129,5 +139,6 @@ int main(){
     for(int val : arr){
         cout<<val <<" ";
     }
+    
     return 0;
 }
